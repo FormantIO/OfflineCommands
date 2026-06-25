@@ -9,7 +9,7 @@
   "devDependencies": {
     "@formant/data-sdk": "^1.17.0",
     "typescript": "^4.3.2",
-    "vite": "^2.5.4"
+    "vite": "^6.4.3"
   },
   "dependencies": {
     "@formant/realtime-sdk": "^1.2.0"
